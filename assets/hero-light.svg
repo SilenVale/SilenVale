@@ -69,6 +69,6 @@
   <rect x="756" y="122" width="70" height="32" rx="7" fill="#f8fafc" stroke="#d0d7de"/>
   <text x="791" y="142" text-anchor="middle" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PG + Py</text>
 
-  <text x="596" y="182" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">$ ship real workflows &amp; verifiable code</text>
+  <text x="596" y="182" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">$ ship verifiable agent workflows</text>
   <rect x="36" y="210" width="808" height="2" rx="1" fill="url(#accent-light)" opacity="0.35"/>
 </svg>
