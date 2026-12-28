@@ -1,17 +1,14 @@
-# 天笑星辰 · Silen
+# Silen (凉尘)
 
-华中科技大学 CS 大二 · 目标 AI 产品经理 · 用 Cursor + Claude 把想法跑成原型
+HUST CS Junior · Focused on **Agent Infra**, workflow execution runtimes, and practical open-source **Agent Skills**.
 
-## 产品类项目
+WeChat Official Account: **凉尘记** (AI workflows, Agent Infra notes & open-source builds)
 
-**[Experience Card](https://github.com/SilenVale/experience-card-adventurex-2026)** —— AdventureX 2026 小红书 Build in Public 赛道作品，把一段真实经历整理成可被别人试用的"经验卡"。
-在线体验：[提交Demo](https://experience-card-adventurex-2026.vercel.app/create) · [正式站](https://experience-card-adventurex-2026.pages.dev/)
-技术栈：React/Vite + Supabase（Auth/Postgres/RLS/Edge Functions）+ Dify + Cloudflare Pages
+## What I'm Building
 
-## 技术/学习类项目
-
-**[Zero to AI MBA](https://github.com/SilenVale/Zero-to-AI-MBA-Data-CNN-Transformer-Bare-Metal-Deep-Learning-in-the-Wild)** —— 从MBA录取数据清洗到纯NumPy手撕CNN/Transformer/CLIP的技术实验记录
-
-**[Multimodal AI Evolution](https://github.com/SilenVale/Multimodal-AI-Evolution-From-Vision-Transformers-to-Large-Multimodal-Models)** —— 多模态AI技术演进知识库，从ViT到大模型
-
-**[抖音调研管道](https://github.com/SilenVale/douyin-research-pipeline)** —— 给定一个抖音账号，自动抓作品列表、评论、转逐字稿并拼成对标分析Excel的Python工具链
+| Project | What it does | Stars |
+| --- | --- | --- |
+| [**exam-coach**](https://github.com/SilenVale/exam-coach) | Open-source Agent Skill for university final exam sprint: dual-ledger tracking, chapter coaching, past-exam & 4-page cram PDFs (`npx skills add SilenVale/exam-coach`). | [![Stars](https://img.shields.io/github/stars/SilenVale/exam-coach?style=flat&label=Stars)](https://github.com/SilenVale/exam-coach/stargazers) |
+| [**agent-runtime-py**](https://github.com/SilenVale/agent-runtime-py) | Python + PostgreSQL implementation of a general-purpose Agent Workflow Execution Runtime. | [![Stars](https://img.shields.io/github/stars/SilenVale/agent-runtime-py?style=flat&label=Stars)](https://github.com/SilenVale/agent-runtime-py/stargazers) |
+| [**experience-card-adventurex-2026**](https://github.com/SilenVale/experience-card-adventurex-2026) | AdventureX 2026 AI product turning real experiences into interactive cards ([Live Demo](https://experience-card-adventurex-2026.pages.dev/)). | [![Stars](https://img.shields.io/github/stars/SilenVale/experience-card-adventurex-2026?style=flat&label=Stars)](https://github.com/SilenVale/experience-card-adventurex-2026/stargazers) |
+| [**douyin-research-pipeline**](https://github.com/SilenVale/douyin-research-pipeline) | Python + ASR pipeline for creator benchmarking, comment collection, and Excel export. | [![Stars](https://img.shields.io/github/stars/SilenVale/douyin-research-pipeline?style=flat&label=Stars)](https://github.com/SilenVale/douyin-research-pipeline/stargazers) |
