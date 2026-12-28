@@ -26,6 +26,10 @@ jobs:
           AUTO_PUSH: false
           THEME: tokyonight
           UTC_OFFSET: 8
+      - name: Preserve tokyonight output
+        run: |
+          mkdir -p /tmp/cards_backup
+          cp -r profile-summary-card-output/tokyonight /tmp/cards_backup/tokyonight
       - name: Generate default summary cards (light)
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
@@ -35,8 +39,9 @@ jobs:
           AUTO_PUSH: false
           THEME: default
           UTC_OFFSET: 8
-      - name: Commit and push generated SVGs
+      - name: Merge dark and light cards and push
         run: |
+          cp -r /tmp/cards_backup/tokyonight profile-summary-card-output/tokyonight
           git add profile-summary-card-output/
           if git diff --cached --quiet; then
             echo "No changes to commit"
@@ -44,5 +49,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh profile summary cards"
+          git commit -m "chore: refresh dark and light profile summary cards"
           git push origin "HEAD:refs/heads/main"
