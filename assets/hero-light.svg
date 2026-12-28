@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" width="100%" role="img" aria-label="Silen (凉尘) — HUST CS Junior · Agent Infra &amp; Open-Source Agent Skills">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#eef4fb"/>
+    </linearGradient>
+    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0f172a" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="230" rx="14" fill="url(#bg-light)"/>
+  <rect width="880" height="230" rx="14" fill="url(#grid-light)"/>
+  <rect x="0.75" y="0.75" width="878.5" height="228.5" rx="13.5" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+
+  <!-- Left column: identity -->
+  <rect x="36" y="32" width="198" height="24" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.3"/>
+  <circle cx="51" cy="44" r="4" fill="#0284c7"/>
+  <text x="63" y="48" fill="#0369a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">AGENT INFRA · OPEN SOURCE</text>
+
+  <text x="36" y="102" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">Silen · 凉尘</text>
+
+  <text x="36" y="132" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">HUST CS Junior · Building Agent Workflow Runtimes &amp; Practical Agent Skills</text>
+
+  <!-- Tech & channel pills -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">
+    <rect x="36" y="156" width="114" height="28" rx="7" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="93" y="174" text-anchor="middle" fill="#1f2328">Agent Runtime</text>
+
+    <rect x="160" y="156" width="104" height="28" rx="7" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="212" y="174" text-anchor="middle" fill="#1f2328">Agent Skills</text>
+
+    <rect x="274" y="156" width="128" height="28" rx="7" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="338" y="174" text-anchor="middle" fill="#1f2328">Python · PG · TS</text>
+
+    <rect x="412" y="156" width="116" height="28" rx="7" fill="#dafbe1" stroke="#1a7f37" stroke-opacity="0.35"/>
+    <text x="470" y="174" text-anchor="middle" fill="#116329">公众号 · 凉尘记</text>
+  </g>
+
+  <!-- Right column: minimalist Agent Runtime state-machine card -->
+  <rect x="576" y="28" width="268" height="174" rx="11" fill="#ffffff" stroke="#d0d7de"/>
+  <circle cx="594" cy="45" r="4" fill="#cbd5e1"/>
+  <circle cx="608" cy="45" r="4" fill="#cbd5e1"/>
+  <circle cx="622" cy="45" r="4" fill="#cbd5e1"/>
+  <text x="640" y="49" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">runtime://silen-vale</text>
+  <line x1="576" y1="60" x2="844" y2="60" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Flow nodes -->
+  <rect x="596" y="76" width="104" height="32" rx="7" fill="#f8fafc" stroke="#0284c7" stroke-opacity="0.55"/>
+  <text x="648" y="96" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">exam-coach</text>
+
+  <line x1="700" y1="92" x2="722" y2="92" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="722,88 729,92 722,96" fill="#0284c7"/>
+
+  <rect x="730" y="76" width="96" height="32" rx="7" fill="#f8fafc" stroke="#d0d7de"/>
+  <text x="778" y="96" text-anchor="middle" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SKILL.md</text>
+
+  <rect x="596" y="122" width="132" height="32" rx="7" fill="#f8fafc" stroke="#2563eb" stroke-opacity="0.55"/>
+  <text x="662" y="142" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">agent-runtime-py</text>
+
+  <line x1="728" y1="138" x2="748" y2="138" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="748,134 755,138 748,142" fill="#2563eb"/>
+
+  <rect x="756" y="122" width="70" height="32" rx="7" fill="#f8fafc" stroke="#d0d7de"/>
+  <text x="791" y="142" text-anchor="middle" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PG + Py</text>
+
+  <text x="596" y="182" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">$ ship real workflows &amp; verifiable code</text>
+  <rect x="36" y="210" width="808" height="2" rx="1" fill="url(#accent-light)" opacity="0.35"/>
+</svg>
