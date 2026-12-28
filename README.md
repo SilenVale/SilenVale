@@ -1,14 +1,20 @@
-# Silen (凉尘)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img width="100%" alt="Silen (凉尘) — HUST CS Junior · Agent Infra & Open-Source Agent Skills" src="./assets/hero-dark.svg">
+  </picture>
+</p>
 
-HUST CS Junior · Focused on **Agent Infra**, workflow execution runtimes, and practical open-source **Agent Skills**.
+## Featured Work
 
-WeChat Official Account: **凉尘记** (AI workflows, Agent Infra notes & open-source builds)
+| Project | What it does | Install / Stack | Stars |
+| --- | --- | --- | --- |
+| [**exam-coach**](https://github.com/SilenVale/exam-coach) | Open-source Agent Skill for university final exam sprint: dual-ledger tracking, chapter coaching, past-exam PDFs & 4-page cram sheets. | `npx skills add SilenVale/exam-coach` | [![Stars](https://img.shields.io/github/stars/SilenVale/exam-coach?style=flat&label=Stars&v=2)](https://github.com/SilenVale/exam-coach/stargazers) |
+| [**agent-runtime-py**](https://github.com/SilenVale/agent-runtime-py) | General-purpose Agent Workflow Execution Runtime focused on reliable state orchestration and execution tracking. | `Python` · `PostgreSQL` | [![Stars](https://img.shields.io/github/stars/SilenVale/agent-runtime-py?style=flat&label=Stars&v=2)](https://github.com/SilenVale/agent-runtime-py/stargazers) |
 
-## What I'm Building
+## What I'm Focusing On
 
-| Project | What it does | Stars |
-| --- | --- | --- |
-| [**exam-coach**](https://github.com/SilenVale/exam-coach) | Open-source Agent Skill for university final exam sprint: dual-ledger tracking, chapter coaching, past-exam & 4-page cram PDFs (`npx skills add SilenVale/exam-coach`). | [![Stars](https://img.shields.io/github/stars/SilenVale/exam-coach?style=flat&label=Stars)](https://github.com/SilenVale/exam-coach/stargazers) |
-| [**agent-runtime-py**](https://github.com/SilenVale/agent-runtime-py) | Python + PostgreSQL implementation of a general-purpose Agent Workflow Execution Runtime. | [![Stars](https://img.shields.io/github/stars/SilenVale/agent-runtime-py?style=flat&label=Stars)](https://github.com/SilenVale/agent-runtime-py/stargazers) |
-| [**experience-card-adventurex-2026**](https://github.com/SilenVale/experience-card-adventurex-2026) | AdventureX 2026 AI product turning real experiences into interactive cards ([Live Demo](https://experience-card-adventurex-2026.pages.dev/)). | [![Stars](https://img.shields.io/github/stars/SilenVale/experience-card-adventurex-2026?style=flat&label=Stars)](https://github.com/SilenVale/experience-card-adventurex-2026/stargazers) |
-| [**douyin-research-pipeline**](https://github.com/SilenVale/douyin-research-pipeline) | Python + ASR pipeline for creator benchmarking, comment collection, and Excel export. | [![Stars](https://img.shields.io/github/stars/SilenVale/douyin-research-pipeline?style=flat&label=Stars)](https://github.com/SilenVale/douyin-research-pipeline/stargazers) |
+- **Agent Infra & Runtimes** — Designing verifiable workflow execution runtimes, tool-call orchestration, and state persistence.
+- **Practical Agent Skills** — Packaging real daily workflows into lightweight, reproducible `SKILL.md` tools for Claude Code, Codex, Cursor, and Antigravity.
+- **Writing in Public** — Sharing hands-on AI workflow breakdowns and Agent Infra notes on WeChat Official Account: **凉尘记**.
